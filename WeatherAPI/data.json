@@ -1,0 +1,54 @@
+{
+    "cities": [
+        "tbilisi",
+        "dubai",
+        "batumi"
+    ],
+    "history": [
+        {
+            "city": "Tbilisi",
+            "temperature": 18.4,
+            "wind_speed": 21.4
+        },
+        {
+            "city": "Tbilisi",
+            "temperature": 18.4,
+            "wind_speed": 21.4
+        },
+        {
+            "city": "Dubai",
+            "temperature": 26.9,
+            "wind_speed": 12.6
+        },
+        {
+            "city": "Tbilisi",
+            "temperature": 18.4,
+            "wind_speed": 21.4
+        },
+        {
+            "city": "Dubai",
+            "temperature": 26.9,
+            "wind_speed": 12.6
+        },
+        {
+            "city": "Tbilisi",
+            "temperature": 18.4,
+            "wind_speed": 21.4
+        },
+        {
+            "city": "Dubai",
+            "temperature": 26.9,
+            "wind_speed": 12.6
+        },
+        {
+            "city": "Tbilisi",
+            "temperature": 18.4,
+            "wind_speed": 21.4
+        },
+        {
+            "city": "Dubai",
+            "temperature": 26.9,
+            "wind_speed": 12.6
+        }
+    ]
+}
