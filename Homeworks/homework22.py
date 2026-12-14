@@ -1,27 +1,12 @@
 from sqlalchemy import create_engine, select
-from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, Session
+from sqlalchemy.orm import Session
+from models import Book
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 engine = create_engine(os.getenv("DATABASE_URL"))
-
-
-class Base(DeclarativeBase):
-    pass
-
-
-class Book(Base):
-    __tablename__ = "books"
-    id: Mapped[int] = mapped_column(primary_key=True)
-    title: Mapped[str]
-    author: Mapped[str]
-    published_year: Mapped[int]
-    is_available: Mapped[bool] = mapped_column(default=True)
-
-
-Base.metadata.create_all(engine)
 
 
 def add_book(title, author, published_year, is_available=True):
