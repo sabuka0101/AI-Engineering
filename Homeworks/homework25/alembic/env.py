@@ -2,12 +2,12 @@ from logging.config import fileConfig
 
 from sqlalchemy import engine_from_config
 from sqlalchemy import pool
-from core.database import Base
+from core import Base
 
 from alembic import context
 import os
 from dotenv import load_dotenv
-from models import Movie
+from models import User
 
 load_dotenv()
 

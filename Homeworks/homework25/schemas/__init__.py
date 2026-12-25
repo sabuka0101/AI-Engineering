@@ -1,1 +1,1 @@
-from .movie import MovieCreate, MovieResponse, MovieUpdate
+from .user import UserCreate, UserResponse
